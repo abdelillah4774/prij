@@ -1,351 +1,278 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>احصل على قالب TONI — عرض للمسوقين بالعمولة</title>
-  <meta name="description" content="سجل عبر البريد لتحصل فوراً على رابط العمولة ومواد الترويج." />
-  <style>
-    /* ====== Mobile-first modern styles (Neumorphism + gradient accents) ====== */
-    :root{
-      --bg:#0f1724; /* dark base */
-      --card:#0b1220;
-      --muted:#94a3b8;
-      --accent1:#7c3aed; /* purple */
-      --accent2:#06b6d4; /* cyan */
-      --glass: rgba(255,255,255,0.03);
-      --radius:14px;
-      font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      background: linear-gradient(180deg, #071225 0%, #071123 60%);
-      color:#e6eef8;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-      line-height:1.4;
-      padding:18px;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>nillv affiliates - تسجيل مسوق بالعمولة</title>
+<style>
+/* ==== إعادة تعيين الخصائص الأساسية ==== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    .wrap{max-width:980px; margin:12px auto;}
-    .topbar{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px}
-    .brand{font-weight:800; font-size:1.05rem; letter-spacing:0.6px}
-    nav a{color:var(--muted); text-decoration:none; margin-left:12px; font-size:0.95rem}
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  line-height: 1.6;
+}
 
-    .hero{
-      background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(6,182,212,0.06));
-      border-radius:var(--radius);
-      padding:18px;
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:14px;
-      box-shadow: 0 8px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
-      backdrop-filter: blur(6px);
-    }
+/* ==== الحاوية الأساسية ==== */
+.container {
+  max-width: 500px;
+  background: #fff;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.4s ease;
+}
 
-    .headline{font-size:1.35rem; font-weight:800; margin:0; color:#fff}
-    .sub{color:var(--muted); margin-top:6px}
+/* ==== شعار الموقع ==== */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
 
-    .cta-row{display:flex; gap:10px; margin-top:10px; flex-wrap:wrap}
-    .btn{
-      background: linear-gradient(90deg,var(--accent1), var(--accent2));
-      color:#fff; padding:10px 14px; border-radius:10px; border:none; cursor:pointer; font-weight:700;
-      box-shadow: 0 6px 18px rgba(99,102,241,0.14);
-      text-decoration:none; display:inline-flex; align-items:center; gap:8px;
-    }
-    .btn.ghost{
-      background:transparent; border:1px solid rgba(255,255,255,0.06); color:#dbeafe;
-    }
-    .card{
-      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-      border-radius:12px;
-      padding:14px;
-      box-shadow: 0 6px 20px rgba(2,6,23,0.5);
-      border: 1px solid rgba(255,255,255,0.02);
-    }
+.logo img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
 
-    /* form */
-    .lead-form{display:flex; gap:8px; margin-top:10px; flex-wrap:wrap}
-    input[type="email"], input[type="tel"]{
-      flex:1; min-width:160px; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.04);
-      background:transparent; color: #e6eef8; outline:none;
-    }
-    .small{font-size:0.92rem; color:var(--muted)}
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2575fc;
+}
 
-    .features{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px}
-    .feature{padding:10px; border-radius:10px; background:var(--glass); text-align:start;}
-    .feature h4{margin:0 0 6px 0; font-size:0.98rem}
+/* ==== العناوين والنصوص ==== */
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111;
+}
 
-    .aside{
-      display:grid; gap:10px;
-    }
+p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
 
-    footer{margin-top:16px; text-align:center; color:var(--muted); font-size:0.9rem}
+/* ==== الحقول ==== */
+input, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
 
-    /* responsive */
-    @media(min-width:900px){
-      .hero{grid-template-columns: 1fr 380px}
-      .features{grid-template-columns: repeat(3,1fr)}
-    }
-    @media(max-width:899px){
-      .features{grid-template-columns: repeat(2,1fr)}
-    }
-    @media(max-width:520px){
-      .features{grid-template-columns: 1fr}
-      .topbar{flex-direction:column; align-items:flex-start}
-    }
+input:focus, textarea:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 5px rgba(37,117,252,0.5);
+  outline: none;
+}
 
-    /* modal */
-    .modal-backdrop{position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(2,6,23,0.6); z-index:60}
-    .modal{max-width:420px; width:92%;}
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
 
-    /* whatsapp floating */
-    .wa-fab{
-      position:fixed; right:20px; bottom:20px; z-index:70;
-      background:linear-gradient(135deg,#25D366,#128C7E); color:#fff; border-radius:999px; padding:12px 14px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.4); text-decoration:none; font-weight:700;
-      display:flex; gap:8px; align-items:center;
-    }
-  </style>
+/* ==== الأزرار ==== */
+button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #2575fc;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #1a5ed6;
+  transform: translateY(-2px);
+}
+
+/* ==== رابط واتساب ==== */
+.optional-link {
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.optional-link a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.optional-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==== قسم الشرح بعد التسجيل ==== */
+#guideSection {
+  display: none;
+  max-width: 800px;
+  background: #fff;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+#guideSection h2 {
+  font-size: 22px;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+#guideSection p {
+  font-size: 16px;
+  margin: 15px 0;
+  color: #555;
+}
+
+#guideSection img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#guideSection a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#guideSection a:hover {
+  text-decoration: underline;
+}
+
+/* ==== تحسين الاستجابة للجوال ==== */
+@media (max-width: 500px) {
+  .container, #guideSection {
+    margin: 30px 15px;
+    padding: 25px 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  #guideSection h2 {
+    font-size: 20px;
+  }
+
+  input, textarea, button {
+    font-size: 15px;
+    padding: 10px 12px;
+  }
+
+  .logo img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo h1 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="topbar">
-      <div class="brand">ToniTemplates — عرض مسوقي</div>
-      <nav>
-        <a href="#features">مميزات</a>
-        <a href="#proofs">آراء</a>
-        <a href="#contact">تواصل</a>
-      </nav>
-    </div>
 
-    <main class="hero" role="main">
-      <section>
-        <div class="card">
-          <h1 class="headline">احصل فورًا على قالب TONI — سجل لتستلم رابط العمولة ومواد الترويج</h1>
-          <p class="sub">سجل بريدك للحصول على رابط العمولة مباشرةً في بريدك الإلكتروني. مثالي للترويج والربح من كل عملية بيع.</p>
-
-          <div class="cta-row">
-            <a class="btn" id="openFormBtn" href="#lead">سجّل الآن</a>
-            <a class="btn ghost" id="affiliatePublic" href="https://tonitemplates.gumroad.com/affiliates" target="_blank" rel="noopener">معاينة صفحة الشركاء</a>
-          </div>
-
-          <div class="features" id="features">
-            <div class="feature"><h4>مواد تسويقية جاهزة</h4><div class="small">صور، نصوص وإرشادات للنشر</div></div>
-            <div class="feature"><h4>نسبة عمولة مجزية</h4><div class="small">تابع عبر لوحة التحكم في Gumroad</div></div>
-            <div class="feature"><h4>دعم للمتابعة</h4><div class="small">تتبع التحويلات ونصائح لتحسين الأداء</div></div>
-          </div>
-        </div>
-
-        <div class="card" id="proofs" style="margin-top:12px">
-          <h3 style="margin:0 0 8px 0">آراء سريعة</h3>
-          <div class="small">"سهولة في الترويج والربط — نتائج سريعة" — مسوق رقمي</div>
-        </div>
-      </section>
-
-      <aside class="aside">
-        <div class="card" id="lead">
-          <h3 style="margin:0 0 8px 0">استلم الرابط فورًا عبر الإيميل</h3>
-
-          <form id="leadForm" class="lead-form" onsubmit="return false;" autocomplete="on">
-            <input type="email" id="emailInput" placeholder="بريدك الإلكتروني" required aria-label="بريدك الإلكتروني">
-            <!-- رقم الهاتف مُحسّن للعرض، لكن ليس إجباريًا -->
-            <input type="tel" id="phoneInput" placeholder="+212 70 618 4406 (اختياري)" aria-label="هاتف">
-            <button class="btn" id="submitLead" type="submit">أرسل الرابط</button>
-          </form>
-
-          <div id="leadMsg" class="small" style="margin-top:10px; display:none;"></div>
-
-          <div style="margin-top:12px" class="small">
-            <strong>السعر/العمولة:</strong> يتم إظهار التفاصيل في لوحة Gumroad. <br>
-            <a href="#contact" class="small">سياسة الخصوصية</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <h4 style="margin:0 0 8px 0">اتصل مباشرة</h4>
-          <div class="small">تواصل عبر واتساب أو أرسل استفسار عبر البريد.</div>
-          <a class="btn ghost" href="tel:+212706184406">اتصال سريع: +212 70 618 4406</a>
-        </div>
-      </aside>
-    </main>
-
-    <footer id="contact">
-      <div class="small">© 2025 ToniTemplates — جميع الحقوق محفوظة. | <a class="small" href="#privacy">الخصوصية</a></div>
-    </footer>
+<!-- نموذج التسجيل -->
+<div class="container" id="signupContainer">
+  <div class="logo">
+    <img src="https://a.top4top.io/p_3616byo461.gif" alt="nillv affiliates">
+    <h1>nillv affiliates</h1>
   </div>
 
-  <!-- WhatsApp floating button (uses wa.me) -->
-  <a class="wa-fab" id="waFab" href="https://wa.me/212706184406?text=مرحبًا%20أريد%20مزيدًا%20من%20المعلومات%20حول%20عرض%20ToniTemplates" target="_blank" rel="noopener">
-    💬 تواصل عبر واتساب
-  </a>
+  <h2>سجل لتصبح مسوقًا بالعمولة</h2>
+  <p>املأ البيانات أدناه وسنرسل لك رابط التسجيل مباشرة على بريدك الإلكتروني، ويمكنك أيضًا التواصل معنا عبر واتساب.</p>
+  
+  <form id="affiliateForm">
+    <input type="text" id="firstName" placeholder="الاسم" required>
+    <input type="text" id="lastName" placeholder="الاسم العائلي" required>
+    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+    <textarea id="experience" placeholder="هل سبق لك العمل في مجال التسويق بالعمولة؟ اشرح بإيجاز"></textarea>
+    <button type="submit">سجل الآن</button>
+  </form>
 
-  <!-- Modal -->
-  <div class="modal-backdrop" id="modal" role="dialog" aria-hidden="true">
-    <div class="modal card" role="document">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <strong id="modalTitle">تم الإرسال</strong>
-        <button class="close-btn" id="closeModal" aria-label="إغلاق" style="background:transparent;border:none;color:#e6eef8;font-size:1.1rem">✕</button>
-      </div>
-      <p class="small" id="modalText" style="margin-top:8px">تحقق من بريدك الإلكتروني للحصول على رابط العمولة ومواد الترويج. إذا لم تصل الرسالة، تحقق من صندوق الرسائل غير المرغوب بها.</p>
-    </div>
+  <div class="optional-link">
+    <a href="https://wa.me/212706184406" target="_blank">تواصل معنا مباشرة عبر واتساب</a>
   </div>
+</div>
 
-  <!-- EmailJS (SDK) -->
-  <script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+<!-- قسم الشرح بعد التسجيل -->
+<div id="guideSection">
+  <h2>كيفية إكمال التسجيل</h2>
+  <p>اضغط على الرابط الذي تم إرساله إلى بريدك الإلكتروني وابدأ بتسجيل حسابك على Gumroad.</p>
+  
+  <img src="https://a.top4top.io/p_3616wxoml1.png" alt="فتح الرابط">
+  <img src="https://b.top4top.io/p_3616hnzba2.png" alt="إنشاء الحساب">
+  <img src="https://c.top4top.io/p_36169j7ne3.png" alt="إنشاء الحساب">
+  <img src="https://d.top4top.io/p_36166b96h4.png" alt="رابط الأفلييت">
+  <img src="https://e.top4top.io/p_3616crucy5.png" alt="رابط الأفلييت"> 
+  <img src="https://f.top4top.io/p_3616r1ie86.png" alt="رابط الأفلييت">
+  <img src="https://g.top4top.io/p_3616i67o27.png" alt="رابط الأفلييت">
+  
+  <a href="https://wa.me/212706184406" target="_blank">تواصل معنا عبر واتساب إن واجهت أي مشكل</a>
+</div>
 
-  <script>
-    /***** إعدادات يجب تعديلها من قبلك في EmailJS (بعد تسجيل حساب) *****/
-    const EMAILJS_USER_ID = 'YOUR_EMAILJS_USER_ID';      // ضع هنا User ID من EmailJS
-    const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID';       // مثال: 'service_xxx'
-    const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';     // مثال: 'template_xxx'
+<script>
+const form = document.getElementById('affiliateForm');
+const signupContainer = document.getElementById('signupContainer');
+const guideSection = document.getElementById('guideSection');
 
-    // رابط العمولة الذي سيرسله النظام تلقائيًا
-    const AFFILIATE_LINK = 'https://tonitemplates.gumroad.com/affiliates';
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+  
+  const firstName = document.getElementById('firstName').value;
+  const lastName = document.getElementById('lastName').value;
+  const email = document.getElementById('email').value;
+  const experience = document.getElementById('experience').value || "لا توجد خبرة.";
 
-    // تهيئة EmailJS
-    (function(){
-      if(window.emailjs && EMAILJS_USER_ID !== 'YOUR_EMAILJS_USER_ID'){
-        emailjs.init(EMAILJS_USER_ID);
-      } else {
-        console.warn('لم يتم تهيئة EmailJS — تذكر استبدال EMAILJS_USER_ID بالمفتاح الخاص بك.');
-      }
-    })();
+  // إرسال البريد عبر Web3Forms
+  fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      access_key: "dc669032-e9df-4762-9640-4b62885b386a",
+      email: email,
+      subject: "تم تسجيلك كمسوق بالعمولة",
+      message: `مرحبًا ${firstName} ${lastName}!\nشكرًا لتسجيلك.\nأكمل التسجيل من هنا: https://toniaffilliates.gumroad.com/affiliates\n\nخبرتك السابقة: ${experience}`
+    })
+  })
+  .then(response => response.json())
+  .then(data => {
+    signupContainer.style.display = "none";
+    guideSection.style.display = "block";
+    guideSection.scrollIntoView({ behavior: 'smooth' });
+  })
+  .catch(err => alert("حدث خطأ! حاول مرة أخرى."));
+});
+</script>
 
-    // عناصر الواجهة
-    const leadForm = document.getElementById('leadForm');
-    const emailInput = document.getElementById('emailInput');
-    const phoneInput = document.getElementById('phoneInput');
-    const submitBtn = document.getElementById('submitLead');
-    const leadMsg = document.getElementById('leadMsg');
-    const modal = document.getElementById('modal');
-    const closeModal = document.getElementById('closeModal');
-
-    // تنسيق رقم الهاتف للعرض (غير إجباري)
-    phoneInput.addEventListener('input', function(e){
-      // إزالة أي حروف غير أرقام وزائد
-      let v = e.target.value.replace(/[^\d+]/g,'');
-      // إذا بدأ ب0 استبداله بمفتاح المغرب إذا يبدو محلياً (اختياري)
-      e.target.value = v;
-    });
-
-    // دالة تحقق إيميل
-    function validateEmail(email){
-      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    }
-
-    // عند الضغط إرسال
-    submitBtn.addEventListener('click', function(){
-      const userEmail = emailInput.value.trim();
-      const userPhone = phoneInput.value.trim();
-
-      if(!validateEmail(userEmail)){
-        showMessage('الرجاء إدخال بريد إلكتروني صالح.', true);
-        return;
-      }
-
-      // إظهار حالة جارٍ الإرسال
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'جارٍ الإرسال...';
-
-      // بيانات القالب لإرسالها إلى EmailJS
-      const templateParams = {
-        to_email: userEmail,               // المستلم (قد يختلف حسب إعدادك)
-        user_email: userEmail,
-        user_phone: userPhone || 'غير مقدم',
-        affiliate_link: AFFILIATE_LINK,
-        subject: 'رابط عمولتك ومواد الترويج — ToniTemplates'
-      };
-
-      // إرسال عبر EmailJS (يفترض أنك استبدلت المفاتيح أعلاه)
-      if(window.emailjs && EMAILJS_USER_ID !== 'YOUR_EMAILJS_USER_ID'){
-        emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
-          .then(function(response){
-            // حفظ محليًا كنسخة من الـ lead
-            saveLocalLead(userEmail, userPhone);
-            showMessage('تم الإرسال! تحقق من بريدك لاستلام الرابط.', false);
-            openModal('تم التسجيل', 'لقد تم إرسال الرابط تلقائيًا إلى بريدك. تأكد من صندوق الرسائل غير المرغوب بها إذا لم يصلك البريد.');
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'أرسل الرابط';
-          }, function(error){
-            console.error('EmailJS error:', error);
-            // فشل الإرسال عبر EmailJS — نجرب الحفظ المحلي مع تعليم المستخدم
-            saveLocalLead(userEmail, userPhone);
-            showMessage('تعذّر إرسال البريد عبر EmailJS — تم حفظ بياناتك محليًا. تذكّر إرسال الرابط يدويًا إذا لزم.', true);
-            openModal('مشكلة في الإرسال', 'لم نتمكن من إرسال البريد تلقائيًا. تم حفظ بياناتك محلياً في المتصفح.');
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'أرسل الرابط';
-          });
-      } else {
-        // EmailJS غير مفعّل: نقوم بتخزين محليًا وإخطار المستخدم ليتابع
-        saveLocalLead(userEmail, userPhone);
-        showMessage('EmailJS غير مفعّل — تم حفظ بياناتك محلياً. استبدل المفاتيح لتفعيل الإرسال الآلي.', true);
-        openModal('محفوظ محليًا', 'EmailJS غير مفعّل. ضع مفاتيح EmailJS في الكود ليُرسَل الرابط تلقائيًا.');
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'أرسل الرابط';
-      }
-    });
-
-    // حفظ بسيط في localStorage (كنسخة احتياطية)
-    function saveLocalLead(email, phone){
-      try {
-        const leads = JSON.parse(localStorage.getItem('toni_affiliate_leads') || '[]');
-        leads.unshift({email: email, phone: phone, time: new Date().toISOString()});
-        localStorage.setItem('toni_affiliate_leads', JSON.stringify(leads));
-      } catch(e){ console.warn('تعذّر حفظ lead محليًا', e); }
-    }
-
-    function showMessage(text, isError){
-      leadMsg.style.display = 'block';
-      leadMsg.style.color = isError ? '#fda4af' : '#bbf7d0';
-      leadMsg.textContent = text;
-      setTimeout(()=>{ leadMsg.style.display = 'none'; }, 7000);
-    }
-
-    // مودال
-    function openModal(title, text){
-      document.getElementById('modalTitle').textContent = title;
-      document.getElementById('modalText').textContent = text;
-      modal.style.display = 'flex';
-    }
-    closeModal.addEventListener('click', function(){ modal.style.display = 'none'; });
-    modal.addEventListener('click', function(e){ if(e.target === modal) modal.style.display = 'none'; });
-
-    // تتبع نقرات ومعاينات (بسيط)
-    document.getElementById('affiliatePublic').addEventListener('click', function(){
-      console.log('فتح صفحة affiliates —', this.href);
-    });
-
-    // فتح الفورم عند الضغط على زر الCTA
-    document.getElementById('openFormBtn').addEventListener('click', function(e){
-      e.preventDefault();
-      const leadEl = document.getElementById('lead');
-      leadEl.scrollIntoView({behavior:'smooth', block:'center'});
-      emailInput.focus();
-    });
-
-    // إضافة إمكانية تعديل رابط العمولة عبر براميتر URL ?aff=...
-    (function(){
-      try{
-        const params = new URLSearchParams(location.search);
-        const custom = params.get('aff');
-        if(custom && /^https?:\/\//i.test(decodeURIComponent(custom))){
-          // استبدال الرابط الافتراضي
-          const newLink = decodeURIComponent(custom);
-          // تغيير الرابط المعروض وزر المعاينة
-          document.getElementById('affiliatePublic').href = newLink;
-          // تغيير الرابط الذي سيرسل للمستخدم
-          // ملاحظة: لن نقبل برابط ضار هنا—المستخدم مسؤول عن الرابط.
-          // لكن نضع تنبيه في الكونسول
-          console.log('تم استخدام رابط عمولة ممرّر عبر العنوان:', newLink);
-        }
-      }catch(e){}
-    })();
-
-    // تحسين: عرض رقم واتساب بتنسيق ظاهر أجمل (عرض في console فقط)
-    console.log('WhatsApp contact ready: https://wa.me/212706184406');
-  </script>
 </body>
 </html>
+
